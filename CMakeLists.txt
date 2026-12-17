@@ -5,4 +5,6 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(Banking_System_Project main.cpp
         Person.cpp
-        Person.h)
+        Person.h
+        ValidationUtility.cpp
+        ValidationUtility.h)
