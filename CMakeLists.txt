@@ -3,4 +3,6 @@ project(Banking_System_Project)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(Banking_System_Project main.cpp)
+add_executable(Banking_System_Project main.cpp
+        Person.cpp
+        Person.h)
