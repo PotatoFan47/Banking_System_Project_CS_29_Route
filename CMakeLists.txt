@@ -9,4 +9,8 @@ add_executable(Banking_System_Project main.cpp
         ValidationUtility.cpp
         ValidationUtility.h
         Client.cpp
-        Client.h)
+        Client.h
+        Employee.cpp
+        Employee.h
+        Admin.cpp
+        Admin.h)
