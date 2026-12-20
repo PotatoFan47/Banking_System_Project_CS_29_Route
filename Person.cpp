@@ -5,14 +5,17 @@ using namespace std;
 #include <string>
 /// Constructor takes the normal parameters
 Person::Person(string name, string password , int id) {
-    this->name = name;
+    setName(name);
     this-> id = id;
-    this->password = password;
+    setPassword(password);
 }
 
 ///Normal setters and getters
 void Person::setName(string name) {
-    this-> name = name;
+    if (ValidationUtility::nameValidation(name)) {
+        this-> name = name;
+    }
+
 }
 
 string Person::getName() {
@@ -28,7 +31,9 @@ int Person::getID() {
 }
 
 void Person::setPassword(string password) {
-    this->password = password;
+    if (ValidationUtility::passwordValidation(password)) {
+        this->password = password;
+    }
 }
 
 string Person::getPassword() {
